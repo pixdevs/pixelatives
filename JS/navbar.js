@@ -1,45 +1,46 @@
-// Sticky Navigation Menu JS Code
-let nav = document.querySelector("nav");
-let scrollBtn = document.querySelector(".scroll-button a");
-console.log(scrollBtn);
-let val;
-window.onscroll = function() {
-  if(document.documentElement.scrollTop > 20){
-    nav.classList.add("sticky");
-    scrollBtn.style.display = "block";
-  }else{
-    nav.classList.remove("sticky");
-    scrollBtn.style.display = "none";
+const toggle = document.querySelector('nav button');
+const links = document.querySelector('#links');
+const header = document.querySelector('header');
+const items = [...links.children];
+const targets = items.map(item => document.querySelector(item.hash));
+
+function setMenu(open) {
+  toggle.setAttribute('aria-expanded', String(open));
+  links.classList.toggle('open', open);
+}
+
+toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+document.addEventListener('click', event => {
+  if (!toggle.contains(event.target)) setMenu(false);
+});
+document.addEventListener('focusin', event => {
+  if (!toggle.contains(event.target) && !links.contains(event.target)) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && links.classList.contains('open')) {
+    setMenu(false);
+    toggle.focus();
   }
+});
+window.matchMedia('(max-width: 800px)').addEventListener('change', () => setMenu(false));
 
-}
-
-// Side NavIgation Menu JS Code
-let body = document.querySelector("body");
-let navBar = document.querySelector(".navbar");
-let menuBtn = document.querySelector(".menu-btn");
-let cancelBtn = document.querySelector(".cancel-btn");
-menuBtn.onclick = function(){
-  navBar.classList.add("active");
-  menuBtn.style.opacity = "0";
-  menuBtn.style.pointerEvents = "none";
-  body.style.overflow = "hidden";
-  scrollBtn.style.pointerEvents = "none";
-}
-cancelBtn.onclick = function(){
-  navBar.classList.remove("active");
-  menuBtn.style.opacity = "1";
-  menuBtn.style.pointerEvents = "auto";
-  body.style.overflow = "auto";
-  scrollBtn.style.pointerEvents = "auto";
-}
-
-// Side Navigation Bar Close While We Click On Navigation Links
-let navLinks = document.querySelectorAll(".menu li a");
-for (var i = 0; i < navLinks.length; i++) {
-  navLinks[i].addEventListener("click" , function() {
-    navBar.classList.remove("active");
-    menuBtn.style.opacity = "1";
-    menuBtn.style.pointerEvents = "auto";
+function highlight() {
+  const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  const top = header.offsetHeight;
+  let current = targets.findLastIndex(target => target.getBoundingClientRect().top <= top + 8);
+  if (atBottom) {
+    // On tall displays, multiple section links can scroll to the same position.
+    const linked = items.findIndex(item => item.hash === location.hash);
+    current = linked >= 0 && targets[linked].getBoundingClientRect().top >= top - 2
+      ? linked : items.length - 1;
+  }
+  items.forEach((item, index) => {
+    if (index === current) item.setAttribute('aria-current', 'location');
+    else item.removeAttribute('aria-current');
   });
 }
+
+window.addEventListener('scroll', highlight, {passive: true});
+window.addEventListener('resize', highlight);
+window.addEventListener('hashchange', highlight);
+highlight();

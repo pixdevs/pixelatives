@@ -1,85 +1,269 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="UTF-8">
-    <title>Cloud House</title>
-    <link rel="stylesheet" href="./CSS/styles.css">
-    <!-- Fontawesome CDN Link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"/>
-    <link rel="shortcut icon" type="image/x-icon" href="/images/logo/favicon.ico?">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   </head>
-<body>
-  <!-- Loader -->
-  <div id="loader"></div>
-  <!-- Move to up button -->
-  <div class="scroll-button">
-    <a href="#home"><i class="fas fa-arrow-up"></i></a>
-  </div>
-  <!-- navgaition menu -->
-  <nav>
-    <div class="navbar">
-      <div class="logo"><a href="#">Cloud House</a></div>
-      <ul class="menu">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#updates">Updates</a></li>
-          <li><a href="#techstack">TechStack</a></li>
-          <li><a href="#documents">Documents</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <div class="cancel-btn">
-            <i class="fas fa-times"></i>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixelatives TechVentures | Business and technology services</title>
+  <meta name="description" content="Our global team helps businesses simplify operations, build dependable IT infrastructure and plan for growth.">
+  <link rel="icon" href="images/logo/pixelatives.svg">
+  <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="CSS/styles.css">
+  <script src="JS/navbar.js" defer></script>
+  <script src="JS/circuit.js" defer></script>
+  <script src="JS/map.js" defer></script>
+</head>
+<body id="home">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  </svg>
+
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="#home" aria-label="Pixelatives TechVentures home">
+        <img width="32" height="48" src="images/logo/pixelatives.svg" alt="">
+      </a>
+      <button class="menu" aria-label="Toggle navigation" aria-controls="links" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20M2 17h20"/></svg>
+      </button>
+      <div id="links">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#ventures">Ventures</a>
+        <a href="#services">Services</a>
+        <a href="#process">How we work</a>
+        <a href="#story">Our story</a>
+      </div>
+      <a class="btn dark" href="#contact">Let’s talk <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <svg class="circuit" aria-hidden="true" focusable="false"></svg>
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap">
+        <div class="intro">
+          <div class="label">Pixelatives TechVentures</div>
+          <h1 id="headline">Built to scale<span>.</span></h1>
+          <div class="signature">Simple, but <em>significant!</em></div>
+          <p>We simplify daily operations, keep your systems running and help you plan for growth.</p>
+          <div class="actions">
+            <a class="btn gold" href="#contact">Start a project <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="btn outline" href="#ventures">How we help <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
-      </ul>
-      <div class="media-icons">
-        <a href="https://github.com/dhananjayansb"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/dhananjayansb/"><i class="fab fa-linkedin"></i></a>
-        <a href="https://www.instagram.com/ig.forevadj/"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div class="hero-art">
+          <img class="stack" src="images/stack.svg" alt="The Pixelatives lightning bolt above three connected layers of a microprocessor" width="660" height="560">
+        </div>
+      </div>
+    </section>
+
+    <section id="ventures" aria-labelledby="venture-title">
+      <div class="wrap block">
+        <div class="venture-heading">
+          <div>
+            <div class="label">Ventures</div>
+            <h2 id="venture-title">What do you need next <span>?</span></h2>
+          </div>
+          <a class="textlink" href="#contact">Talk to us <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="partners">
+          <article>
+            <svg class="diagram prototype" aria-hidden="true" viewBox="0 0 336 120" fill="none" stroke-linejoin="round" stroke-linecap="round">
+              <g stroke="#53658d">
+                <path d="M0 48h40l12 12h72M16 76h40l8-8h62M200 60h65l12-12h43M212 68h38l8 8h78"/>
+                <circle cx="16" cy="76" r="3" fill="#0b102b"/><circle cx="320" cy="48" r="3" fill="#0b102b"/>
+                <path d="M70 26h8m-4-4v8m180 64h8m-4-4v8"/>
+              </g>
+              <path class="flow" stroke="#ffb31a" stroke-width="2" d="M52 60h30m165 0h18"/>
+              <g transform="translate(112 32) skewY(-12)" stroke-width="1.5">
+                <rect class="back" x="-16" y="-12" width="112" height="76" rx="5" stroke="#566587" fill="#111b38"/>
+                <rect class="middle" x="-8" y="-6" width="112" height="76" rx="5" stroke="#8998b7" fill="#172443"/>
+                <rect width="112" height="76" rx="5" stroke="#e0eaff" fill="#111b38"/>
+                <path stroke="#bccce8" d="M0 15h112m-99 14h27m-27 7h35"/>
+                <path stroke="#ffb322" stroke-width="3" d="M9 8h.1m6 0h.1m6 0h.1"/>
+                <rect class="demo-button" x="13" y="47" width="31" height="13" rx="2" fill="#ffb322"/>
+                <rect x="61" y="26" width="40" height="34" rx="2" stroke="#768aae" fill="#1e3056"/>
+                <path d="m74 39-5 4 5 4m14-8 5 4-5 4m-5-11-4 14" stroke="#eef5ff"/>
+              </g>
+              <path class="pointer" d="m189 63 10 35 6-12 12 14 6-6-13-13 13-4z" fill="#ffb322" stroke="#0b102b" stroke-width="2"/>
+            </svg>
+            <div class="audience">New ventures</div>
+            <h3>Launch with a clear plan</h3>
+            <p>Decide what to offer first, what it will cost and which systems you need before you commit to a full launch.</p>
+            <a href="#strategy">Venture support <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+          <article>
+            <svg class="diagram automation" aria-hidden="true" viewBox="0 0 336 120" fill="none" stroke-linejoin="round" stroke-linecap="round">
+              <defs>
+                <g id="unit" stroke="#c5d4f1" stroke-width="1.5">
+                  <path d="M-23 0 0-13 23 0v26L0 39l-23-13Z" fill="#19284a"/>
+                  <path d="M0 13 23 0v26L0 39Z" fill="#0e1731"/>
+                  <path d="M-23 0 0-13 23 0 0 13Z" fill="#293d61"/>
+                  <path d="M-15 13l7 4m-7 3 7 4" stroke="#ffb322"/>
+                </g>
+              </defs>
+              <g stroke="#53658d">
+                <path d="M0 48h33l12 12h25M13 76h30l8-8h19M266 60h25l12-12h20M266 68h19l8 8h43"/>
+                <circle cx="13" cy="76" r="3" fill="#0b102b"/><circle cx="323" cy="48" r="3" fill="#0b102b"/>
+                <path d="M73 20h8m-4-4v8m177-4h8m-4-4v8M80 94l33 18 55-31 55 31 33-18"/>
+                <path d="m78 80 36 20 54-30 54 30 36-20"/>
+              </g>
+              <path class="flow" stroke="#ffb322" stroke-width="2" d="m85 63 83-46 83 46M86 74l34 18 48-26 48 26 34-18"/>
+              <use href="#unit" x="80" y="53"/><use href="#unit" x="256" y="53"/>
+              <g stroke-width="1.5" stroke="#d4e1ff">
+                <path d="m168 76 37-21v14l-37 21-37-21V55Z" fill="#172645"/>
+                <path d="m131 55 37-21 37 21-37 21Z" fill="#304461"/>
+                <g class="processor"><path d="M168 60l37-21v9l-37 21-37-21v-9Z" fill="#ed9600" stroke="#ffb322"/>
+                <path d="m131 39 37-21 37 21-37 21Z" fill="#ffb322" stroke="#ffd683"/>
+                <path d="m156 39 9 5 16-10" stroke="#0b102b" stroke-width="3"/>
+              </g>
+            </g>
+            </svg>
+            <div class="audience">Growing teams</div>
+            <h3>Free up time</h3>
+            <p>Connect the tools your team already uses so orders, reports and updates move between them without repeated data entry.</p>
+            <a href="#automation">Automation &amp; AI <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+          <article>
+            <svg class="diagram pilot" aria-hidden="true" viewBox="0 0 336 120" fill="none" stroke-linejoin="round" stroke-linecap="round">
+              <g stroke="#53658d">
+                <path d="M0 48h40l12 12h72M16 76h40l8-8h62M200 60h65l12-12h43M212 68h38l8 8h78"/>
+                <circle cx="16" cy="76" r="3" fill="#0b102b"/><circle cx="320" cy="48" r="3" fill="#0b102b"/>
+                <path d="M70 26h8m-4-4v8m180 64h8m-4-4v8m-175 6 46 15 92-29"/>
+              </g>
+              <path class="flow" stroke="#ffb31a" stroke-width="2" d="M52 60h30m165 0h18"/>
+              <g stroke-width="1.5" stroke="#c5d4f1">
+                <path d="m101 74 15-7 15 7v18l-15 7-15-7Z" fill="#263a5f"/>
+                <path d="m101 74 15 7 15-7v18l-15 7V81" fill="#121c37"/>
+                <path d="m137 47 15-7 15 7v34l-15 7-15-7Z" fill="#263a5f"/>
+                <path d="m137 47 15 7 15-7v34l-15 7V54" fill="#121c37"/>
+                <path d="m173 23 15-7 15 7v47l-15 7-15-7Z" fill="#263a5f"/>
+                <path d="m173 23 15 7 15-7v47l-15 7V30" fill="#121c37"/>
+                <path d="m109 48 13-7 1-10 26-14m-10-1 10 1-3 10" stroke="#ffb322" stroke-width="2"/>
+              </g>
+              <g class="lens">
+              <path d="m213 79 22 22" stroke="#111b38" stroke-width="14"/>
+              <path d="m213 79 22 22" stroke="#ffb322" stroke-width="9"/>
+              <circle cx="194" cy="60" r="28" stroke="#111b38" stroke-width="10" fill="#132040" fill-opacity=".92"/>
+              <circle cx="194" cy="60" r="28" stroke="#ffb322" stroke-width="4"/>
+              <path d="m181 60 9 9 17-18" stroke="#ffb322" stroke-width="3"/>
+              </g>
+            </svg>
+            <div class="audience">Established businesses</div>
+            <h3>Handle more demand</h3>
+            <p>Find the bottlenecks in your systems and plan upgrades around them. Keep serving customers as your business grows.</p>
+            <a href="#architecture">Systems architecture <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="service-title">
+      <div class="wrap block">
+        <div class="service-intro">
+          <div class="label">Services</div>
+          <h2 id="service-title">From idea to scale<span>.</span></h2>
+          <p class="scenario">We’ll help you decide what to set up now and what can wait.</p>
+        </div>
+        <ol class="services">
+          <li id="strategy">
+            <h3>Business planning</h3>
+            <p>Build a launch plan to share with investors. <span id="specialists">Our partners help with company setup, legal work and accounting.</span></p>
+          </li>
+          <li id="design">
+            <h3 id="websites">Branding &amp; websites</h3>
+            <p>Make your business easy to find with a distinct visual identity, your own domain and a website we build and host.</p>
+          </li>
+          <li id="cloud">
+            <h3>IT infrastructure &amp; cloud</h3>
+            <p>Keep your team connected with business email, cloud hosting, shared storage and tested backups.</p>
+          </li>
+          <li id="software">
+            <h3>Custom software</h3>
+            <p>We build apps around how you work, from internal dashboards to customer portals for orders and invoices.</p>
+          </li>
+          <li id="architecture">
+            <h3>Systems architecture</h3>
+            <p>We find bottlenecks across your software and infrastructure so you can handle peak demand with targeted upgrades.</p>
+          </li>
+          <li id="automation">
+            <h3>Automation &amp; AI</h3>
+            <p>Automate routine reports with scripts and use AI to sort requests and draft replies for your team to review.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="process" class="tint" aria-labelledby="process-title">
+      <div class="wrap block">
+        <div class="label">How we work</div>
+        <h2 id="process-title">How we make it happen<span>.</span></h2>
+        <p class="scenario">We agree on what needs to improve and how you’ll know it worked.</p>
+        <ol class="steps">
+          <li>
+            <h3>Define the outcome</h3>
+            <p>Pick a result that matters, like shorter wait times, fewer errors or lower operating costs.</p>
+          </li>
+          <li>
+            <h3>Find the cause</h3>
+            <p>We work with your team to trace the problem across processes, software and infrastructure.</p>
+          </li>
+          <li>
+            <h3>Test the change</h3>
+            <p>Try a small change in daily use and compare the results before rolling it out more widely.</p>
+          </li>
+          <li>
+            <h3>Keep it working</h3>
+            <p>We train your team, document the setup and help you adapt it as your needs change.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="story" class="wrap block split" aria-labelledby="story-title">
+      <div>
+        <div class="label">Our story</div>
+        <h2 id="story-title">Built on friendship<span>.</span></h2>
+        <p>Pixelatives was found by 2 college nerds, who diversified into different industries but still holding a common grit towards what started as a side-hustle.</p>
+        <p>Different careers kept our curiosity alive, feeding fresh ideas back into the studio. Every client sharpened our questions, turned unfamiliar problems into compasses, and showed us where to grow in our professional environments.</p>
+        <p>The friends we once rang for advice now build beside us—one distributed team, still chasing the quiet rush of making someone’s day lighter.</p>
+      </div>
+      <figure class="network">
+        <div class="hubs" role="group" aria-label="Team locations on the world map">
+          <button type="button" id="india" aria-label="India" style="--x:397; --y:139"></button>
+          <button type="button" id="uae" aria-label="United Arab Emirates" style="--x:359; --y:121"></button>
+          <button type="button" id="germany" class="north" aria-label="Germany" style="--x:294; --y:74"></button>
+          <button type="button" id="france" class="south" aria-label="France" style="--x:280; --y:85"></button>
+          <button type="button" id="usa" aria-label="United States" style="--x:128; --y:94"></button>
+          <button type="button" id="taiwan" aria-label="Taiwan" style="--x:468; --y:117"></button>
+          <button type="button" id="malaysia" class="north" aria-label="Malaysia" style="--x:435; --y:147"></button>
+          <button type="button" id="singapore" class="south" aria-label="Singapore" style="--x:441; --y:157"></button>
+          <button type="button" id="melbourne" aria-label="Australia" style="--x:506; --y:224"></button>
+        </div>
+        <figcaption>One team, across the Globe!<span></span></figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap block split">
+      <div>
+        <div class="label">Let’s talk</div>
+        <h2>What could we<br>simplify for you<span>?</span></h2>
+      </div>
+      <div>
+        <p>Tell us what’s slowing your team down or what you’re planning next. We’ll help you decide where to start.</p>
+        <div class="actions">
+          <a class="btn gold" href="https://www.linkedin.com/company/pixelatives/">LinkedIn <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="btn outline" href="https://www.instagram.com/pixelatives">Instagram <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
       </div>
     </div>
-    <div class="menu-btn">
-      <i class="fas fa-bars"></i>
+    <div class="wrap community">
+      <p>Thank you to the open-source community for the tools we build on, and to the AI agents that help us write, test and refine our code.</p>
+      <a class="textlink" href="https://www.linkedin.com/company/pixelatives/">We’d love to collaborate <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-  </nav>
-
-<!-- Home Section Start -->
- <section class="home" id="home">
-   <div class="home-content">
-     <div class="text">
-       <div class="text-one">Hello 👋,</div>
-       <div class="text-two">We're Cloud House</div>
-     </div>
-   </div>
- </section>
-
-<!-- Contact Me section Start -->
-  <section class="contact" id="contact">
-    <div class="content">
-      <div class="title"><span>Contact Me</span></div>
-      <div class="text">
-        <div class="topic">Have Any Project?</div>
-          <a class="btn github" href="https://github.com/dhananjayansb">
-            <i class="fab fa-github"></i>
-          </a>
-          <a class="btn whatsapp" href="https://api.whatsapp.com/send?phone=918056772048&amp;text=Hi there! I have a question :)">
-            <i class="fab fa-whatsapp"></i>
-          </a>
-          <a class="btn mobile" href="tel:+918056772048">
-            <i class="fas fa-mobile"></i>
-          </a>
-          <a class="btn instagram" href="https://www.instagram.com/ig.forevadj/">
-            <i class="fab fa-instagram"></i>
-          </a>
-          <a class="btn linkedin" href="https://www.linkedin.com/in/dhananjayansb/">
-            <i class="fab fa-linkedin"></i>
-          </a>
-      </div>
+    <div class="wrap signoff">
+      <span>Pixelatives TechVentures</span>
+      <a href="#home">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
-  </section>
-
-  <script src="./JS/navbar.js"></script>
-  <script src="./JS/loader.js"></script>
-  <script> AOS.init({startEvent: 'load',});</script>
+  </footer>
 </body>
 </html>

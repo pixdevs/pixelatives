@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 560" fill="none">
+<style>
+ .signal { opacity: 0; }
+ @media (prefers-reduced-motion: no-preference) {
+   .lid { animation: lift 6s ease-in-out infinite; }
+   .core { animation: lift 6s -.6s ease-in-out infinite; --height: -4px; }
+   .signal {
+     stroke-dasharray: 16 360;
+     animation: conduct 5.6s linear infinite;
+   }
+   .return { animation-delay: -2.8s; }
+   .fast { animation-delay: -1.4s; }
+   .slow { animation-delay: -4.2s; }
+ }
+ @keyframes lift {
+   50% { transform: translateY(var(--height, -9px)); }
+ }
+ @keyframes conduct {
+   0% { opacity: 0; stroke-dashoffset: 18; }
+   7%, 37% { opacity: 1; }
+   49%, 100% { opacity: 0; stroke-dashoffset: -320; }
+ }
+</style>
+<defs>
+ <g id="contacts" stroke-linecap="round" stroke-linejoin="round">
+   <path stroke="#92560a" stroke-width="7" d="m0 0-9 5v8l-9 5"/>
+   <path stroke="#ffbe39" stroke-width="6" d="m0-2-10 6v8l-9 5"/>
+   <path stroke="#ffe693" stroke-width="2" d="m0-4-11 6m-2 10-7 4"/>
+ </g>
+ <g id="pins">
+   <use xlink:href="#contacts" x="158" y="384"/>
+   <use xlink:href="#contacts" x="175" y="393.5"/>
+   <use xlink:href="#contacts" x="192" y="403"/>
+   <use xlink:href="#contacts" x="209" y="412.5"/>
+   <use xlink:href="#contacts" x="226" y="422"/>
+   <use xlink:href="#contacts" x="243" y="431.5"/>
+   <use xlink:href="#contacts" x="260" y="441"/>
+   <use xlink:href="#contacts" x="277" y="450.5"/>
+   <use xlink:href="#contacts" x="294" y="460"/>
+ </g>
+ <linearGradient id="base"><stop stop-color="#252f51"/><stop offset=".48" stop-color="#151a36"/><stop offset=".52" stop-color="#080c22"/><stop offset="1" stop-color="#111833"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#ed8900"/><stop offset=".46" stop-color="#ffb00e"/><stop offset=".53" stop-color="#f88b00"/><stop offset="1" stop-color="#ffb20b"/></linearGradient>
+ <linearGradient id="silver"><stop stop-color="#c8ccda"/><stop offset=".46" stop-color="#f7f9ff"/><stop offset=".53" stop-color="#b3bbcd"/><stop offset="1" stop-color="#e9ecf6"/></linearGradient>
+ <linearGradient id="surface" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edf0f8"/></linearGradient>
+ <linearGradient id="light" x2="1" y2=".4"><stop stop-color="#ffe887"/><stop offset="1" stop-color="#ffae0f"/></linearGradient>
+ <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="16"/></filter>
+ <path id="tile" d="M141 188Q116 174 141 160L305 68Q330 54 355 68L519 160Q544 174 519 188L355 280Q330 294 305 280Z"/>
+ <path id="rim" d="M128.5 174V196Q128.5 204 141 211L305 303Q330 317 355 303L519 211Q531.5 204 531.5 196V174Z"/>
+ <g id="tracks" stroke="#bbc2d2" stroke-width="1.35" stroke-linejoin="round">
+ <path d="M245 346 90 258V206L15 164M246 366 55 259H8M218 386 91 315H34M218 403 135 356 49 405M281 423 148 498H76M303 436 203 492V525"/>
+ <path stroke="#ffa800" d="M207 363 74 288H42M259 415 147 478H111"/>
+ <g fill="white"><circle cx="15" cy="164" r="4"/><circle cx="8" cy="259" r="4"/><circle cx="34" cy="315" r="4"/><circle cx="49" cy="405" r="4"/><circle cx="76" cy="498" r="4"/><circle cx="203" cy="525" r="4"/></g>
+ <g fill="#ffad0a" stroke="none"><circle cx="42" cy="288" r="5"/><circle cx="111" cy="478" r="5"/><circle cx="90" cy="230" r="4"/></g>
+ </g>
+ <path id="bolt" d="M-36 48H-77C-99 48-104 25-92 4L-3-144C11-166 39-156 34-127L13-17-9-8 16-136-75 16Q-81 28-76 28H-31Z"/>
+</defs>
+<use xlink:href="#tracks"/><use xlink:href="#tracks" transform="translate(660) scale(-1 1)"/>
+<g stroke="#ffab0d" stroke-width="3" stroke-linecap="round">
+ <path class="signal" d="M15 164 90 206V258L245 346"/>
+ <path class="signal fast" d="M218 386 91 315H34"/>
+ <path class="signal return" d="M415 346 570 258V206L645 164"/>
+ <path class="signal slow" d="M626 315H569L442 386"/>
+</g>
+<path stroke="#c0c5d2" stroke-dasharray="5 6" d="M129 172V353M531 172V353M330 277V462M176 197V384M484 197V384"/>
+<use xlink:href="#tile" y="216" fill="#253252" opacity=".25" filter="url(#blur)"/>
+<use xlink:href="#pins"/><use xlink:href="#pins" transform="translate(660) scale(-1 1)"/>
+<g transform="translate(0 166)">
+ <use xlink:href="#rim" fill="url(#base)"/><use xlink:href="#tile" fill="#252d49" stroke="#465173" stroke-width="2"/>
+ <use xlink:href="#tile" transform="translate(33 17) scale(.9)" stroke="#606985"/>
+ <path d="M166 213l5 3m6 3 5 3m6 3 5 3" stroke="#ffb000" stroke-width="4" stroke-linecap="round"/>
+ <path d="M451 239l44-25" stroke="#05091c" stroke-width="6" stroke-linecap="round"/>
+ <path d="M454 237l21-12" stroke="#ffbc18" stroke-width="3" stroke-linecap="round"/>
+</g>
+<use xlink:href="#tile" y="123" fill="#ff9900" opacity=".45" filter="url(#blur)"/>
+<g class="core">
+<g transform="translate(0 84)">
+ <use xlink:href="#rim" fill="url(#gold)"/><use xlink:href="#tile" fill="url(#light)" stroke="#fff4ad" stroke-width="2"/>
+ <use xlink:href="#tile" transform="translate(26 14) scale(.92)" stroke="#fff5c2"/>
+</g>
+</g>
+<use xlink:href="#tile" y="52" fill="#9b5600" opacity=".32" filter="url(#blur)"/>
+<g class="lid">
+<use xlink:href="#rim" fill="url(#silver)"/>
+<use xlink:href="#tile" fill="url(#surface)" stroke="#cdd3e1" stroke-width="1.5"/>
+<use xlink:href="#tile" transform="translate(6.6 3.48) scale(.98)" stroke="white" stroke-width="3"/>
+<g transform="translate(330 170) scale(1 .59) rotate(30) scale(.76)">
+ <g transform="translate(4 7)"><use xlink:href="#bolt" fill="#d87e00"/><use xlink:href="#bolt" transform="rotate(180)" fill="#02051a"/></g>
+ <use xlink:href="#bolt" fill="#ffac13"/><use xlink:href="#bolt" transform="rotate(180)" fill="#121937"/>
+</g>
+</g>
+<g font-family="Consolas,monospace" font-weight="bold" font-size="31" fill="#141a37">
+ <text transform="translate(71 128) rotate(-12)">&lt;/&gt;</text><text transform="translate(523 99) rotate(12)">{ }</text>
+</g>
+<path stroke="#ffab00" stroke-width="3" d="M189 45v14m-7-7h14M595 414v16m-8-8h16M430 494v12m-6-6h12"/>
+</svg>
