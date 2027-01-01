@@ -1,13 +1,15 @@
 # Pixelatives TechVentures
 
-Open [index.html](index.html) in a browser to preview the site. No build step is required.
+A static, responsive marketing site for Pixelatives, presented at [pixdevs.github.io/pixelatives](https://pixdevs.github.io/pixelatives/).
 
-The site uses the [SVG logo](images/logo/pixelatives.svg) in the header and as the favicon.
-The [transparent PNG](images/logo/pixelatives.png) is available for use outside the website.
+## Our Story
 
-## Link previews
+**Built on friendship.** Pixelatives started as a side hustle between two college nerds who branched into different industries, bound by the same stubborn grit.
 
-The [1200 × 630 share image](images/pixelatives-share.png) uses the homepage artwork and headline.
-Publish it alongside the HTML and [sitemap](sitemap.xml). The sharing tags are in the HTML head so they work without JavaScript.
+Different careers kept our curiosity alive, feeding fresh ideas back into the studio. Every client sharpened our questions, turned unfamiliar problems into compasses, and showed us where to grow.
 
-If the public URL changes, replace `https://pixdevs.github.io/pixelatives/` in `index.html` and `sitemap.xml`, including the image and logo URLs.
+The friends we once rang for advice now build beside us—one distributed team, still chasing the quiet rush of making someone’s day lighter.
+
+## Services
+
+We build websites and custom software, run cloud infrastructure, automate workflows, and provide systems architecture and venture planning.
